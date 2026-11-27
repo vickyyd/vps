@@ -1,0 +1,77 @@
+# Academic / Research Publishers
+# IEEE, ACM, Elsevier, Springer, Wiley, Nature, arXiv, etc.
+
+payload:
+  # IEEE
+  - DOMAIN-SUFFIX,ieee.org
+  - DOMAIN-SUFFIX,computer.org
+
+  # ACM
+  - DOMAIN-SUFFIX,acm.org
+  - DOMAIN-SUFFIX,dl.acm.org
+
+  # Elsevier
+  - DOMAIN-SUFFIX,elsevier.com
+  - DOMAIN-SUFFIX,sciencedirect.com
+  - DOMAIN-SUFFIX,sciencedirectassets.com
+  - DOMAIN-SUFFIX,scopus.com
+  - DOMAIN-SUFFIX,els-cdn.com
+
+  # Springer Nature
+  - DOMAIN-SUFFIX,springer.com
+  - DOMAIN-SUFFIX,springerlink.com
+  - DOMAIN-SUFFIX,springernature.com
+  - DOMAIN-SUFFIX,nature.com
+
+  # Wiley
+  - DOMAIN-SUFFIX,wiley.com
+  - DOMAIN-SUFFIX,onlinelibrary.wiley.com
+
+  # ACS / RSC
+  - DOMAIN-SUFFIX,acs.org
+  - DOMAIN-SUFFIX,pubs.acs.org
+  - DOMAIN-SUFFIX,rsc.org
+
+  # Taylor & Francis
+  - DOMAIN-SUFFIX,tandfonline.com
+  - DOMAIN-SUFFIX,taylorandfrancis.com
+
+  # Oxford / Cambridge
+  - DOMAIN-SUFFIX,oup.com
+  - DOMAIN-SUFFIX,academic.oup.com
+  - DOMAIN-SUFFIX,cambridge.org
+
+  # Science / AAAS / JSTOR
+  - DOMAIN-SUFFIX,science.org
+  - DOMAIN-SUFFIX,sciencemag.org
+  - DOMAIN-SUFFIX,jstor.org
+
+  # arXiv / Google Scholar
+  - DOMAIN-SUFFIX,arxiv.org
+  - DOMAIN-SUFFIX,scholar.google.com
+
+  # Clarivate / Web of Science
+  - DOMAIN-SUFFIX,webofscience.com
+  - DOMAIN-SUFFIX,webofknowledge.com
+  - DOMAIN-SUFFIX,clarivate.com
+
+  # AIP / IOP / APS / PNAS
+  - DOMAIN-SUFFIX,aip.org
+  - DOMAIN-SUFFIX,scitation.org
+  - DOMAIN-SUFFIX,iop.org
+  - DOMAIN-SUFFIX,aps.org
+  - DOMAIN-SUFFIX,pnas.org
+
+  # Open Access Publishers
+  - DOMAIN-SUFFIX,mdpi.com
+  - DOMAIN-SUFFIX,frontiersin.org
+  - DOMAIN-SUFFIX,plos.org
+
+  # Others
+  - DOMAIN-SUFFIX,sagepub.com
+  - DOMAIN-SUFFIX,annualreviews.org
+  - DOMAIN-SUFFIX,asme.org
+  - DOMAIN-SUFFIX,ascelibrary.org
+  - DOMAIN-SUFFIX,spiedigitallibrary.org
+  - DOMAIN-SUFFIX,worldscientific.com
+  - DOMAIN-SUFFIX,doi.org
